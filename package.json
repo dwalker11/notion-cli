@@ -1,0 +1,24 @@
+{
+  "name": "gtd2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "notion-gtd": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.5",
+    "meow": "^13.2.0",
+    "ora": "^8.0.1",
+    "ora-progress-bar": "^1.2.1"
+  }
+}
